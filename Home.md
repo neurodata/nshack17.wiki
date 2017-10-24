@@ -17,3 +17,8 @@ We will have a final wrap-up **Friday morning at TBD**.
 Questions? Talk to EricP and/or Greg!
 
 ***
+
+(Gitter)[https://gitter.im/nshack17/Lobby]!
+
+***
+
