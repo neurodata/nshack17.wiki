@@ -18,7 +18,7 @@ Questions? Talk to EricP and/or Greg!
 
 ***
 
-(Gitter)[https://gitter.im/nshack17/Lobby]!
+Chat on [Gitter](https://gitter.im/nshack17/Lobby)!
 
 ***
 
