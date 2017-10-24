@@ -3,6 +3,8 @@ Welcome to the Neurostorm Hackathon (2017 @ MBL).
 
 Hackathon room is Loeb G70.
 
+We will meet at **9am on Wednesday in Loeb G70**.
+
 Daily coffee breaks at 10:00am (outside Loeb G70)
 
 All meals in Swope dining room:
