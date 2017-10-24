@@ -12,4 +12,8 @@ All meals in Swope dining room:
 * Lunch: 11:30 - 1:30
 * Dinner: 5:30 - 7
 
+We will have a final wrap-up **Friday morning at TBD**.
+
+Questions? Talk to EricP and/or Greg!
+
 ***
