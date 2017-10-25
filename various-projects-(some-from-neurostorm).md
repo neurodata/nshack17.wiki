@@ -23,7 +23,8 @@
 2. XRM & EM from bobby/eva in boss
 
 
-# zbrain [@perlman, @alexbaden, @benfalk, @onyeka]
+# zbrain 
+[@perlman, @alexbaden, @benfalk, @onyeka]
 
 3. EM stack ingested
 1. LM stacks ingested
