@@ -31,3 +31,9 @@
 1. LM stacks ingested
 2. atlas ingested 
 3. something with registration
+
+# CATMAID
+
+1. Export packed docker image w/ published data
+2. Boss tilesource
+3. CATMAID sources for neuroglancer
