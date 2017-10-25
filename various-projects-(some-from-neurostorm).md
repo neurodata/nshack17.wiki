@@ -1,4 +1,5 @@
-# MRI [@abadea, @gkiar, @ebridge, @tristan. @wgr]
+# MRI 
+[@abadea, @gkiar, @ebridge, @tristan. @wgr]
 
 2. ndmg-f bids app & in openneuro
 3. samba bids app
@@ -7,14 +8,16 @@
 6. getting all of ndmg compliant with most recent bids raw data and derivative specs
 7. adding functionality to ndmg to support HCP data
 
-# synapses [@bstadt, @alexbaden, @fcollman, @perlman, @wgr, @benfalk]
+# synapses 
+[@bstadt, @alexbaden, @fcollman, @perlman, @wgr, @benfalk]
 
 1. synapse detection pipeline
 2. annual label pipeline
 
 
 
-# boss [@wgr, @benfalk, @perlman, @gkiar, @eva&co]
+# boss 
+[@wgr, @benfalk, @perlman, @gkiar, @eva&co]
 
 1. bigbrain in boss
 2. XRM & EM from bobby/eva in boss
