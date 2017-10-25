@@ -7,6 +7,7 @@
 5. bids derivative spec for connectomes
 6. getting all of ndmg compliant with most recent bids raw data and derivative specs
 7. adding functionality to ndmg to support HCP data
+8. small animal connectome statistics
 
 # synapses 
 [@bstadt, @alexbaden, @fcollman, @perlman, @wgr, @benfalk]
